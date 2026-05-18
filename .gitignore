@@ -1,4 +1,4 @@
 myenv/
 __pycache__/
 *.npy
-*.log
+live_logs.csv
